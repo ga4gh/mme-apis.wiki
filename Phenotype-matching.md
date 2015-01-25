@@ -1,0 +1,10 @@
+## Algorithms for phenotype matching
+
+[This page](http://funsimmat.bioinf.mpi-inf.mpg.de/help3.php) provides a wonderful summary of various semantic similarity scores. 
+
+### UI score
+The easiest measure to implement that provides decent performance (on our test data) is probably actually the `UI` score.
+
+Given two bags of HPO terms, `p` and `q`, the `UI` score is defined as:
+* let `I(t)` for a set of terms `t`, be the set of terms in `t` and all the ancestors of the terms in `t`
+* `UI(p, q) = Size{Intersection{I(p), I(q)}} / Size{Union{I(p), I(q)}}` 
