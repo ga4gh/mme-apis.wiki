@@ -1,4 +1,3 @@
-## Endpoints
 Below are a list of live implementations of the API, and the associated base URLs.
 
 | Matchmaker | description | base URL | IP Address |
