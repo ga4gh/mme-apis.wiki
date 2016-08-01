@@ -1,6 +1,3 @@
-
-## Open-source API implementations
-
 Here are the open-source implementations of the MME API that we are aware of:
 
 1. MME reference server: https://github.com/MatchmakerExchange/reference-server. This implementation provides a concrete but simple example of one method for performing phenotype and gene-level matchmaking using an elasticsearch index.
