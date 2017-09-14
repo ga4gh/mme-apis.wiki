@@ -8,3 +8,4 @@ Below are a list of live implementations of the API, and the associated base URL
 | Monarch | production | http://mme.monarchinitiative.org | |
 | MyGene2 | production | https://mygene2.gs.washington.edu/MyGene2/mme | |
 | PhenomeCentral | production | https://phenomecentral.org/rest/remoteMatcher | |
+| PubCaseFinder | production | https://pubcasefinder.dbcls.jp/mme | |
