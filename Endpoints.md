@@ -7,5 +7,6 @@ Below are a list of live implementations of the API, and the associated base URL
 | GeneMatcher | production | https://genematcher.org/mmapi | 128.220.229.7 |
 | Monarch | production | http://mme.monarchinitiative.org | |
 | MyGene2 | production | https://mygene2.gs.washington.edu/MyGene2/mme | |
+| _matchbox_ | production | https://seqr.broadinstitute.org/api/matchmaker/v1 | |
 | PhenomeCentral | production | https://phenomecentral.org/rest/remoteMatcher | |
 | PubCaseFinder | production | https://pubcasefinder.dbcls.jp/mme | |
