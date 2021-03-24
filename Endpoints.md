@@ -2,7 +2,7 @@ Below are a list of live implementations of the API, and the associated base URL
 
 | Matchmaker | description | base URL | IP Address | API versions |
 | ---------- | ----------- | -------- | ---------- | ------------ |
-| DECIPHER | production | https://decipher.sanger.ac.uk/mmapi/v1 | | v1.0 |
+| DECIPHER | production | https://www.deciphergenomics.org/mmapi/v1 | | v1.0 |
 | GeneMatcher | staging | https://staging.phenodbmatcher.net/mmapi | 198.244.109.106 | v1.0, v1.1 |
 | GeneMatcher | production | https://genematcher.org/mmapi | 128.220.229.7 | v1.0, v1.1 |
 | Monarch | production | http://mme.monarchinitiative.org | | v1.0 |
